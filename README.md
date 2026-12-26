@@ -84,12 +84,16 @@ OMR_API_KEY=
 
 Pastikan alamat dan port sesuai dengan layanan OMR yang dipasang. Aplikasi Laravel tetap dapat digunakan untuk mengelola data, ujian, dan kunci jawaban tanpa layanan itu, tetapi pemindaian/koreksi otomatis dan pembuatan LJK memerlukan layanan yang dapat dihubungi. Detail pemasangan komponen OMR Python mengikuti paket atau repositorinya sendiri.
 
+### Mengunduh program layanan OMR
+
+Unduh program OMR dari [folder Google Drive ini](https://drive.google.com/drive/folders/1j7Y9CO2yTfLxonJ2rtWt4VMOgWN2iVpK?usp=drive_link)
+
 ### Menjalankan layanan OMR
 
-Di folder `omr-service` dari paket OMR, siapkan lingkungan Python lalu jalankan API. Contoh untuk Linux/macOS:
+Jalankan perintah berikut dari folder proyek Laravel untuk masuk ke folder saudara `omr-service`, lalu siapkan lingkungan Python. Contoh untuk Linux/macOS:
 
 ```bash
-cd omr-service
+cd ../omr-service
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
